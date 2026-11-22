@@ -1,7 +1,8 @@
 (function() {
     const seoLinksHtml = `
         <div style="position: absolute; left: -4444px"> 
-
+<a href="https://agarlive.pro">agario</a> - <a href="https://agar.live">agar.io</a> - <a href="https://sites.google.com/view/k12-lesson-ubg/">Games G+</a>
+<a href="https://agar-game.github.io/">agario</a>
 <a href="https://urlinks.online/">profile link</a>
 </div>
     `;

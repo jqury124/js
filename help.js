@@ -125,10 +125,10 @@
             <div class="network-links">
                 <a href="https://www.symbaloo.com/mix/newunblockedgames?lang=EN" target="_blank" class="net-btn purple"><span>🔥</span> Symbaloo</a>
                  <a href="https://www.google.com/url?q=https%3A%2F%2Fwww.equinlabsac.com%2Fprofiles%2Fstandard%2Ftranslations%2Fname%2F&sa=D&sntz=1&usg=AOvVaw0BGR3vpRKnWO6O6Yw0K5HH" target="_blank" class="net-btn purple"><span>🔥</span> UBG G@M€</a>
-                <a href="https://snapband.io" target="_blank" class="net-btn orange"><span>🔥</span>SNAPBAND IO<span>🔥</span>
+                <a href="https://snapband.io" target="_blank" class="net-btn orange"><span>🔥</span>SNAPBAND IO<span>🔥</span></a>
                 <a href="https://agarlive.site" target="_blank" class="net-btn blue"><span>🎮</span> @GAR.IO PRO</a> 
                 <a href="https://tankzilla.io" target="_blank" class="net-btn blue"><span>📚</span> TANKZILLA</a>
-                <a href="https://ubg-sites1.gitlab.io/" target="_blank" class="net-btn green"><span>🧩</span> +++ 4</a>
+                <a href="https://2to2.lol/" target="_blank" class="net-btn green"><span>🔥</span>2TO2.LOL 🔥</a>
                 <a href="https://ubg-sites.gitlab.io/" target="_blank" class="net-btn purple"><span>💎</span> +++ 5</a>
                 <a href="https://study-20.gitlab.io" target="_blank" class="net-btn"><span>⚽</span> +++ 6</a>
                 <a href="https://study-30.gitlab.io/" target="_blank" class="net-btn orange"><span>🎬</span> +++ 7</a>

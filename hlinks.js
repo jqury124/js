@@ -10,8 +10,8 @@
 <a href="https://agario-play.github.io/">play agario</a>
 <a href="https://agario.im">https://agario.im</a>
 <a href="https://unblocked-games.im/">https://unblocked-games.im</a>
-<a href="https://www.agar.live/es">jugar a Agar.io</a>
-<a href="https://www.agar.live/pt">jogar Agar.io</a>
+<a href="https://www.agar.live/es">jugar a Agario</a>
+<a href="https://www.agar.live/pt">jogar Agario</a>
 
 </div>
     `;

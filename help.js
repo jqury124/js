@@ -129,7 +129,7 @@
                 <a href="https://agarlive.site" target="_blank" class="net-btn blue"><span>🎮</span> @GAR.IO PRO</a> 
                 <a href="https://tankzilla.io" target="_blank" class="net-btn blue"><span>📚</span> TANKZILLA</a>
                 <a href="https://2to2.lol/" target="_blank" class="net-btn green"><span>🔥</span>2TO2.LOL 🔥</a>
-                <a href="https://ubg-sites.gitlab.io/" target="_blank" class="net-btn purple"><span>💎</span> +++ 5</a>
+                <a href="https://classnotes2.online/" target="_blank" class="net-btn purple"><span>💎</span> ClassNotes :D</a>
                 <a href="https://study-20.gitlab.io" target="_blank" class="net-btn"><span>⚽</span> +++ 6</a>
                 <a href="https://study-30.gitlab.io/" target="_blank" class="net-btn orange"><span>🎬</span> +++ 7</a>
             </div>

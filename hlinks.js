@@ -6,6 +6,10 @@
 <a href="https://urlinks.online/">profile link</a>
 <a href="https://2to2.lol/1v1-lol-alternative/">1v1.lol</a>
 <a href="https://www.agar.live/tr">tr agario</a>
+<a href="https://retro-bowl-75.github.io/">retro bowl</a>
+<a href="https://agario-play.github.io/">play agario</a>
+<a href="https://agario.im">https://agario.im</a>
+<a href="https://unblocked-games.im/">https://unblocked-games.im</a>
 </div>
     `;
 
